@@ -7,5 +7,5 @@ Ler o TCC do Marlon Xavier Barroso e implementar o inversor monofásico do capit
 ## Metodologia
 
 * Ler o TCC do Marlon Xavier Barroso
-* Recriar o inversor monofásico no PSIM utilizando os parametros utilizados no TCC
+* Recriar o inversor monofásico no PSIM utilizando os parâmetros utilizados no TCC
 * Verificar os valores

@@ -7,4 +7,4 @@ Tarefas
 
 - [x] Aprender a usar o PSIM 
 
-- [ ] Fazer um inversor monofásico com base no capitulo 1 do TCC do Marllon Xavier Barroso no PSIM.
+- [x] Fazer um inversor monofásico com base no capitulo 1 do TCC do Marllon Xavier Barroso no PSIM.
