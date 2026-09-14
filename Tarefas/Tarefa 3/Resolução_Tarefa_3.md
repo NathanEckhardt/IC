@@ -1,4 +1,4 @@
-# Tarefa 2
+# Tarefa 3
 
 * Recriar o inversor monofásico no PSIM utilizando os parâmetros utilizados no TCC
 
