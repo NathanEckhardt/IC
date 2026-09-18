@@ -8,4 +8,4 @@ Modelar no PSIM a malha de modulação de um conversor trifásico.
 
 * Utilizar os dados da tabela apresentadas.
 
-!![fig](Imagens/Tabela_de_Variáveis.png)
+![fig](Imagens/Tabela_de_Variáveis.png)
